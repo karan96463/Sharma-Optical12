@@ -1,0 +1,71 @@
+<div class="profile-container">
+
+  <div class="glass-card header-card">
+    <div class="avatar-wrapper">
+      <img [src]="profileImage" alt="User Avatar" class="avatar-img">
+      <button class="camera-btn" (click)="changeProfileImage()">
+        <i class="fa fa-camera"></i>
+      </button>
+    </div>
+
+    <h2 class="user-name">{{ userName }}</h2>
+    <p class="user-email">{{ userEmail }}</p>
+
+    <button class="edit-button" (click)="editProfile()">
+      <i class="fa fa-edit"></i> Edit Profile
+    </button>
+  </div>
+
+  <div class="glass-card">
+    <h3 class="section-title">App Preferences</h3>
+
+    <div class="setting-row">
+      <i class="fa fa-moon icon"></i>
+      <span>Dark Mode</span>
+
+      <label class="switch">
+        <input type="checkbox" (change)="toggleDarkMode($event)">
+        <span class="slider round"></span>
+      </label>
+    </div>
+
+    <div class="setting-row clickable" (click)="openLanguageMenu()">
+      <i class="fa fa-language icon"></i>
+      <span>Language</span>
+      <span class="value">English</span>
+    </div>
+
+    <div class="setting-row clickable" (click)="viewNotifications()">
+      <i class="fa fa-bell icon"></i>
+      <span>Notifications</span>
+    </div>
+  </div>
+
+  <div class="glass-card">
+    <h3 class="section-title">Account Actions</h3>
+
+    <div class="setting-row clickable" (click)="viewOrders()">
+      <i class="fa fa-shopping-bag icon"></i>
+      <span>My Orders</span>
+    </div>
+
+    <div class="setting-row clickable" (click)="viewPaymentMethods()">
+      <i class="fa fa-credit-card icon"></i>
+      <span>Payment Methods</span>
+    </div>
+
+    <div class="setting-row clickable" (click)="viewAddresses()">
+      <i class="fa fa-map-marker icon"></i>
+      <span>Shipping Addresses</span>
+    </div>
+
+    <div class="setting-row clickable" (click)="viewPrescriptions()">
+      <i class="fa fa-file-text icon"></i>
+      <span>My Prescriptions</span>
+    </div>
+  </div>
+
+  <button class="logout-btn" (click)="logout()">
+    <i class="fa fa-sign-out"></i> Log Out
+  </button>
+</div>

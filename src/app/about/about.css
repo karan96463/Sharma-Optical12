@@ -1,0 +1,43 @@
+.about-container {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.about-container h1 {
+  color: #004aad;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.about-container h1 span {
+  color: #007bff;
+}
+
+.about-container p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+.btn-home {
+  background-color: #007bff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-home:hover {
+  background-color: #0056b3;
+}

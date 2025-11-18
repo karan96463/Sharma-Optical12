@@ -1,0 +1,280 @@
+/* 🌐 General Reset & Font */
+body {
+  margin: 0;
+  font-family: '', sans-serif;
+  background-color: #f8f9fc;
+  color: #222;
+}
+
+/* 🔹 Hero Banner */
+.hero-banner {
+  background: linear-gradient(135deg, #0078d7, #00bcd4);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  border-radius: 0 0 30px 30px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.hero-banner h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.hero-banner p {
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.hero-banner button {
+  background: white;
+  color: #0078d7;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hero-banner button:hover {
+  background: #0078d7;
+  color: white;
+  box-shadow: 0 0 10px rgba(255,255,255,0.6);
+}
+
+/* 🔍 Search Bar */
+.search-bar {
+  text-align: center;
+  margin: 25px 0;
+}
+
+.search-bar input {
+  width: 80%;
+  max-width: 500px;
+  padding: 12px 20px;
+  border: 2px solid #ccc;
+  border-radius: 30px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.search-bar input:focus {
+  border-color: #0078d7;
+}
+
+/* 🛍️ Category Section */
+.category-section {
+  padding: 20px;
+  text-align: center;
+}
+
+.category-section h3 {
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+}
+
+.category-scroll-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  padding: 10px 0;
+  scrollbar-width: none;
+}
+
+.category-scroll-container::-webkit-scrollbar {
+  display: none;
+}
+
+.category-item {
+  flex: 0 0 auto;
+  background: white;
+  border-radius: 15px;
+  width: 120px;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  padding: 10px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.category-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}
+
+.category-item img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 8px;
+}
+
+/* ✨ Featured Section */
+.featured-section {
+  padding: 40px 20px;
+  text-align: center;
+  background: linear-gradient(90deg, #e3f2fd, #ffffff);
+  border-radius: 20px;
+  margin: 30px 15px;
+}
+
+.featured-section h3 {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+}
+
+.featured-section .subtitle {
+  color: #555;
+  font-size: 1rem;
+}
+
+/* 💎 Value Proposition Section */
+.value-proposition-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.value-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  width: 280px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: transform 0.3s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+}
+
+.value-card.secondary {
+  background: #f0f9ff;
+}
+
+.value-card h4 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #0078d7;
+}
+
+.value-card p {
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.value-card .icon {
+  width: 40px;
+  height: 40px;
+  stroke: #0078d7;
+  fill: none;
+  stroke-width: 2;
+}.btn-submit {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.btn-submit:hover {
+  background-color: #0056b3;
+}
+
+/* 🆕 New Arrivals Section */
+.new-arrivals-section {
+  padding: 20px;
+  text-align: center;
+}
+
+.new-arrivals-section h3 {
+  font-size: 1.7rem;
+  margin-bottom: 15px;
+}
+
+.new-arrivals-list {
+  list-style: none;
+  padding: 0;
+}
+
+.new-arrival-item {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+  margin: 10px auto;
+  max-width: 600px;
+}
+
+.new-arrival-item img {
+  width: 80px;
+  border-radius: 10px;
+  margin-right: 15px;
+}
+
+.new-arrival-item h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.new-arrival-item p {
+  color: #777;
+  margin: 5px 0 0;
+}
+
+.new-arrival-item button {
+  background: #0078d7;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.new-arrival-item button:hover {
+  background: #005fa3;
+}
+
+.new-arrivals-section button {
+  background: #00bcd4;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 25px;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.new-arrivals-section button:hover {
+  background: #0097a7;
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 600px) {
+  .new-arrival-item {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .new-arrival-item img {
+    margin-bottom: 10px;
+  }
+
+  .value-proposition-section {
+    flex-direction: column;
+  }
+}

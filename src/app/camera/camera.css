@@ -1,0 +1,35 @@
+.camera-container {
+  text-align: center;
+  margin: 20px auto;
+}
+
+video {
+  width: 320px;
+  height: 240px;
+  border: 2px solid #333;
+  border-radius: 8px;
+  background: black;
+  display: block;
+  margin: 20px auto;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.note {
+  font-size: 14px;
+  color: gray;
+  margin-top: 10px;
+}
